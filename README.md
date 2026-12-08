@@ -1,16 +1,66 @@
-## Hi there 👋
 
-<!--
-**redhzo25/redhzo25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# OLEG
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### SYSTEM ANALYST · BUSINESS PROCESSES · IT SOLUTIONS
+
+<p>
+  <img src="https://img.shields.io/badge/Location-Vladivostok-1f6feb?style=flat-square" />
+  <img src="https://img.shields.io/badge/Work-Remote%20Open-238636?style=flat-square" />
+</p>
+
+*Analyzing processes. Identifying problems. Building better solutions.*
+
+<p>
+  <a href="README.md">🇬🇧 English</a> |
+  <a href="README_RU.md">🇷🇺 Русский</a>
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I have practical experience in accounting, warehouse operations and business processes.
+
+My work involves analyzing business data, identifying discrepancies, investigating issues in operational systems and collaborating with developers on system improvements.
+
+I'm interested in system analysis, software logic, user needs and finding technical solutions to business problems.
+
+## 🛠 Skills & Tools
+
+**Practical Experience**
+
+<p>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/1C-DC3C2A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/Business%20Processes-333333?style=flat-square" />
+</p>
+
+**Currently Learning**
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20API-Learning-6B7280?style=flat-square" />
+  <img src="https://img.shields.io/badge/BPMN%20%2F%20UML-Learning-6B7280?style=flat-square" />
+</p>
+
+## 🎓 Education
+
+- **VGUES** — Vocational Education, Accounting.
+- **IMES** — Higher Education, Business Informatics *(in progress)*.
+
+## 📂 Projects
+
+Practical projects in system analysis, business process modeling, database management and IT solution design will be published here.
+
+---
+
+<div align="center">
+
+*Technology should solve real-world problems.*
+
+</div>
