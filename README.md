@@ -55,7 +55,7 @@ I'm interested in system analysis, software logic, user needs and finding techni
 
 ## 📂 Projects
 
-Practical projects in system analysis, business process modeling, database management and IT solution design will be published here.
+- [Warehouse Management System](https://github.com/redhzo25/warehouse-management-system) — a practical case for system analysis, requirements engineering and IT solution design. The repository includes a [learning hub](https://github.com/redhzo25/warehouse-management-system/tree/main/docs/learning) and a [competency matrix](https://github.com/redhzo25/warehouse-management-system/blob/main/docs/learning/competency-matrix.md).
 
 ---
 
