@@ -55,7 +55,7 @@
 
 ## 📂 Проекты
 
-Здесь будут представлены практические проекты по системному анализу, моделированию бизнес-процессов, работе с базами данных и проектированию IT-решений.
+- [Warehouse Management System](https://github.com/redhzo25/warehouse-management-system) — практический кейс по системному анализу, работе с требованиями и проектированию IT-решений. В репозитории есть [учебный раздел](https://github.com/redhzo25/warehouse-management-system/tree/main/docs/learning) и [матрица компетенций](https://github.com/redhzo25/warehouse-management-system/blob/main/docs/learning/competency-matrix_RU.md).
 
 ---
 
